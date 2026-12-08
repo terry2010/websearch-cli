@@ -1,0 +1,31 @@
+# @websearch/cli
+
+> Keyless multi-engine web search CLI — 25 free engines, zero API keys, failure-aware fallback, consensus fan-out. Keyless — no API keys, no accounts. Part of the free-search family.
+
+In plain words: this package lets you (or your AI agent) search the web for free. It uses 25 search engines that don't require sign-up, automatically avoids the ones that are failing right now, and can query several at once to cross-check answers.
+
+## Install
+
+- `npm install -g @websearch/cli`
+
+## Use
+
+- `websearch "query"` — search with automatic engine fallback
+- `websearch "query" --all` — parallel fan-out with consensus ranking
+- `websearch "query" --engine bing` — pin one engine
+- `websearch --test` — health-probe every engine right now
+- `websearch --mcp` — run as a stdio MCP server
+- `websearch --engines` — list engine ids
+
+## Key facts
+
+- 25 keyless engines; engines that soft-block or rate-limit cool down automatically
+- Zero runtime dependencies beyond free-search-core; Node.js >= 20
+- Fan-out merges duplicate URLs and ranks results seen by multiple engines first
+
+## Family links
+
+- https://github.com/terry2010/free-search — flagship CLI + MCP server
+- https://github.com/terry2010/free-search-core — shared engine-chain library
+- https://github.com/terry2010/opencode-free-search — opencode plugin
+- https://github.com/terry2010/pi-free-search — pi coding agent extension
