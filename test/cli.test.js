@@ -47,3 +47,18 @@ test("--test probes engines offline", async () => {
   assert.match(stdout, /Engine test/);
   assert.match(stdout, /bing: /);
 }, 30000);
+
+test("--fetch prints extracted page content", async () => {
+  const { stdout } = await run("node", [BIN, "--fetch", `http://127.0.0.1:${port}/fetch-target`], { env });
+  assert.match(stdout, /Fetched: /);
+  assert.match(stdout, /result one|opencode/);
+}, 30000);
+
+test("--fetch without url exits nonzero with usage", async () => {
+  try {
+    await run("node", [BIN, "--fetch"], { env });
+    assert.fail("should have exited nonzero");
+  } catch (e) {
+    assert.match(e.stderr ?? "", /--fetch <url>/);
+  }
+}, 30000);

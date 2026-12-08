@@ -19,6 +19,7 @@ websearch "your query" --engine bing
 websearch --test                    # probe every engine's health right now
 websearch --engines                 # list engine ids
 websearch --mcp                     # run as stdio MCP server
+websearch --fetch <url>           # fetch a page, get clean markdown content
 ```
 
 ## Why it exists
