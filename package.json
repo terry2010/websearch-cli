@@ -1,6 +1,6 @@
 {
   "name": "@websearch/cli",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Keyless multi-engine web search CLI — 25 free engines, zero API keys, failure-aware fallback, consensus fan-out",
   "type": "module",
   "license": "MIT",
@@ -8,17 +8,22 @@
     "websearch": "./bin/websearch.js"
   },
   "keywords": [
-    "web-search",
-    "search-engine",
+    "ai-agent",
+    "claude-code",
+    "cli",
+    "cline",
+    "codex",
+    "coding-agent",
+    "copilot",
+    "cursor",
     "keyless",
-    "no-api-key",
-    "multi-engine",
+    "llm",
     "mcp",
     "mcp-server",
-    "cli",
-    "ai-agent",
-    "llm",
-    "coding-agent"
+    "multi-engine",
+    "no-api-key",
+    "search-engine",
+    "web-search"
   ],
   "files": [
     "bin/",
