@@ -1,6 +1,6 @@
 {
   "name": "@websearch/cli",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Keyless multi-engine web search CLI — 25 free engines, zero API keys, failure-aware fallback, consensus fan-out",
   "type": "module",
   "license": "MIT",

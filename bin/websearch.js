@@ -3,4 +3,4 @@
 // websearch series exposes the fetch tool as web_fetch in MCP mode.
 import { runCli } from "free-search-core";
 
-process.exitCode = await runCli(process.argv.slice(2), { progname: "websearch", fetchToolName: "web_fetch" });
+process.exitCode = await runCli(process.argv.slice(2), { progname: "websearch", searchToolName: "web_search", fetchToolName: "web_fetch", probeToolName: "web_search_test" });
