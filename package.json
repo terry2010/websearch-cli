@@ -39,6 +39,7 @@
   "homepage": "https://github.com/terry2010/websearch-cli",
   "bugs": "https://github.com/terry2010/websearch-cli/issues",
   "scripts": {
-    "test": "node --test test/cli.test.js"
+    "test": "node --test test/cli.test.js",
+    "test:e2e": "node --test test/e2e.test.js test/e2e-mcp-wire.test.js"
   }
 }
