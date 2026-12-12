@@ -1,6 +1,6 @@
 {
   "name": "@websearch/cli",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "Keyless multi-engine web search CLI — 25 free engines, zero API keys, failure-aware fallback, consensus fan-out",
   "type": "module",
   "license": "MIT",
@@ -16,20 +16,28 @@
     "coding-agent",
     "copilot",
     "cursor",
+    "grok",
+    "junie",
     "keyless",
+    "kilo",
     "llm",
     "mcp",
     "mcp-server",
     "multi-engine",
     "no-api-key",
+    "opencode",
+    "pi",
     "search-engine",
+    "tavily-alternative",
+    "vibe",
     "web-search"
   ],
   "files": [
     "bin/",
     "LICENSE",
     "README.md",
-    "llms.txt"
+    "llms.txt",
+    "llms-install.md"
   ],
   "engines": {
     "node": ">=20"
